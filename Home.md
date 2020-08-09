@@ -1,0 +1,3 @@
+# Welcome to a tutorial on how to make a password generator!
+
+This is a tutorial for intermediate Python coders who want a tutorial to learn a few more python functions. I created this tutorial to show a few tkinter widgets you might not know of and a little unfamiliar lines of code! modify my code and post your code [here](https://github.com/VismayaAtreya/Make-a-Password-Generator/issues) for others to see. Or, if you have any questions, ask them [here](https://github.com/VismayaAtreya/Make-a-Password-Generator/issues). Now, let's get started!
